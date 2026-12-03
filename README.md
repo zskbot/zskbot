@@ -1,38 +1,47 @@
-# zskbot Docs <!-- omit in toc -->
+# Introduction to GitHub
 
-Welcome to zskbot Docs! zskbot documentation is open source, meaning anyone from inside or outside the company can contribute. For full contributing guidelines, visit our [contributing guide](https://docs.github.com/en/contributing).
+_Get started using GitHub in less than an hour._
 
+## Welcome
 
-## Quick links by contributor type
+People use GitHub to build some of the most advanced technologies in the world. Whether you’re visualizing data or building a new game, there’s a whole community and set of tools on GitHub that can help you do it even better. GitHub Skills’ “Introduction to GitHub” exercise guides you through everything you need to start contributing in less than an hour.
 
-* **Hubbers (zskbot employees):** See [CONTRIBUTING.md](https://github.com/github/docs-content/blob/main/CONTRIBUTING.md) in the `docs-content` repository for zskbot-specific processes.
+- **Who is this for**: New developers, new GitHub users, and students.
+- **What you'll learn**: We'll introduce repositories, branches, commits, and pull requests.
+- **What you'll build**: We'll make a short Markdown file you can use as your [profile README](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme).
+- **Prerequisites**: None. This exercise is a great introduction for your first day on GitHub.
+- **How long**: This exercise takes less than one hour to complete.
 
-* **Open source contributors:** See [CONTRIBUTING.md](https://github.com/github/docs/blob/main/.github/CONTRIBUTING.md) in the `docs` repository for a quick-start summary.
+In this exercise, you will:
 
-## How we sync changes across Docs repositories
+1. Create a branch
+2. Commit a file
+3. Open a pull request
+4. Merge your pull request
 
-There are two zskbot Docs repositories: 
+### How to start this exercise
 
-- **`github/docs`** (public): Open to external contributions
+Simply copy the exercise to your account, then give your favorite Octocat (Mona) **about 20 seconds** to prepare the first lesson, then **refresh the page**.
 
-- **`github/docs-internal`** (private): For zskbot employee contributions. 
+[![](https://img.shields.io/badge/Copy%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/new?template_owner=skills&template_name=introduction-to-github&owner=%40me&name=skills-introduction-to-github&description=Exercise:+Introduction+to+GitHub&visibility=public)
 
-The two repositories sync frequently. Content changes in one are reflected in the other.  Hubbers might prefer to post in `docs` when working with a customer, but `docs` has limitations on the types of contributions it accepts to safeguard the site and our workflows. Internal contributions should usually go to `docs-internal`.
+<details>
+<summary>Having trouble? 🤷</summary><br/>
 
-**Important:** The `docs` repository accepts contributions to content files (`.md` files in `/content` and select `/data` sections like reusables only). Infrastructure files, workflows, and site-building code are not open for external modification.
+When copying the exercise, we recommend the following settings:
 
-## New to contributing
+- For owner, choose your personal account or an organization to host the repository.
 
-Here are some resources to help you get started with open source contributions:
+- We recommend creating a public repository, since private repositories will use Actions minutes.
 
-* [Finding ways to contribute to open source on GitHub](https://docs.github.com/en/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github)
-* [Set up Git](https://docs.github.com/en/get-started/git-basics/set-up-git)
-* [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow)
-* [How we use pull requests on Docs](https://docs.github.com/en/contributing/collaborating-on-github-docs/about-contributing-to-github-docs#pull-requests)
+If the exercise isn't ready in 20 seconds, please check the [Actions](../../actions) tab.
 
-## License
+- Check to see if a job is running. Sometimes it simply takes a bit longer.
 
-This project is dual-licensed under:
+- If the page shows a failed job, please submit an issue. Nice, you found a bug! 🐛
 
-* **Creative Commons Attribution 4.0** - for documentation and content in the assets, content, and data folders (see [LICENSE](LICENSE))
-* **MIT License** - for code (see [LICENSE-CODE](LICENSE-CODE))
+</details>
+
+---
+
+&copy; 2026 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
