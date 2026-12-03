@@ -5,7 +5,7 @@ Welcome to zskbot Docs! zskbot documentation is open source, meaning anyone from
 
 ## Quick links by contributor type
 
-* **Hubbers (zskbot employees):** See [CONTRIBUTING.md](https://github.com/github/docs-content/blob/main/CONTRIBUTING.md) in the `docs-content` repository for GitHub-specific processes.
+* **Hubbers (zskbot employees):** See [CONTRIBUTING.md](https://github.com/github/docs-content/blob/main/CONTRIBUTING.md) in the `docs-content` repository for zskbot-specific processes.
 
 * **Open source contributors:** See [CONTRIBUTING.md](https://github.com/github/docs/blob/main/.github/CONTRIBUTING.md) in the `docs` repository for a quick-start summary.
 
