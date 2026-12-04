@@ -117,7 +117,7 @@ A categorized collection of technology and workflow badges. These badges identif
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=fff" alt="Redis">
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=000" alt="Firebase">
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=fff" alt="SQLite">
-  <img src="https://img.shields.io/badge/Serverless- FD5750?style=flat-square&logo=serverless&logoColor=fff" alt="Serverless">
+  <img src="https://img.shields.io/badge/Serverless-FD5750?style=flat-square&logo=serverless&logoColor=fff" alt="Serverless">
   <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" alt="REST API">
 </p>
 
