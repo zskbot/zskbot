@@ -54,6 +54,15 @@ The cards below are generated from GitHub profile and repository data. They upda
   <a href="https://github.com/zskbot/zskbot">
     <img src="https://img.shields.io/github/last-commit/zskbot/zskbot?style=for-the-badge" alt="Last commit date for the profile repository">
   </a>
+  <a href="https://github.com/zskbot/zskbot">
+    <img src="https://img.shields.io/github/issues/zskbot/zskbot?style=for-the-badge" alt="Current open issues on the profile repository">
+  </a>
+  <a href="https://github.com/zskbot/zskbot">
+    <img src="https://img.shields.io/github/license/zskbot/zskbot?style=for-the-badge" alt="Current repository license">
+  </a>
+  <a href="https://github.com/zskbot/zskbot">
+    <img src="https://img.shields.io/github/languages/top/zskbot/zskbot?style=for-the-badge" alt="Primary language detected in the profile repository">
+  </a>
 </p>
 
 ## Featured repository
