@@ -1,26 +1,68 @@
-<!-- Profile header: official GitHub account avatar -->
+<!-- Profile introduction -->
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/241179063?v=4" width="132" height="132" alt="zskbot GitHub profile avatar">
+  <img src="https://avatars.githubusercontent.com/u/241179063?v=4" width="144" height="144" alt="Huỳnh Hoài Thương GitHub avatar">
 </p>
 
-<h1 align="center">Huỳnh Hoài Thương</h1>
+<h1 align="center">Hi, I'm Huỳnh Hoài Thương</h1>
 
 <p align="center">
-  <a href="https://github.com/zskbot"><img src="https://img.shields.io/badge/GitHub-zskbot-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub zskbot"></a>
-  <a href="https://velclaw.site"><img src="https://img.shields.io/badge/Website-Velclaw-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Velclaw website"></a>
-  <a href="mailto:Nvht25052002@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <strong>Developer · Automation Engineer · Designer · Open-source Builder</strong>
 </p>
 
 <p align="center">
-  <strong>Developer · Automation Engineer · Designer · Open-source enthusiast</strong>
+  <a href="https://github.com/zskbot"><img src="https://img.shields.io/badge/GitHub-@zskbot-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub zskbot"></a>
+  <a href="https://velclaw.site"><img src="https://img.shields.io/badge/Portfolio-Velclaw-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Velclaw website"></a>
+  <a href="mailto:Nvht25052002@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email"></a>
 </p>
 
-I build developer tools, automation workflows, web applications, and AI-assisted products. I enjoy exploring open-source software, connecting services, and turning ideas into practical tools.
+## About Huỳnh Thương
 
-- ✉️ **Email:** [Nvht25052002@gmail.com](mailto:Nvht25052002@gmail.com)
-- 💻 **GitHub:** [@zskbot](https://github.com/zskbot)
-- 🌐 **Website:** [velclaw.site](https://velclaw.site)
-- 🤝 **Collaboration:** developer tooling, automation, web applications, design systems, and AI agents.
+I'm Huỳnh Hoài Thương, a developer who enjoys building useful software, automating repetitive work, and shaping clear interfaces. My work brings together **engineering, product thinking, and visual design** — from command-line tools and developer platforms to web applications and AI-assisted workflows.
+
+I explore open-source projects, connect APIs and cloud services, and turn ideas into practical tools that people can use. I care about maintainable code, thoughtful user experience, accessible documentation, and shipping features that solve real problems.
+
+## What I work on
+
+- **Developer tools:** CLIs, API integrations, code utilities, and open-source workflows.
+- **Automation & infrastructure:** build pipelines, deployment workflows, cloud services, and developer operations.
+- **Web products:** responsive interfaces, dashboards, documentation, and full-stack applications.
+- **AI-assisted software:** practical assistants, agent workflows, and integrations that improve how people build.
+- **Product & visual design:** interface systems, interaction details, and consistent developer experiences.
+
+## Current direction
+
+I'm growing a connected ecosystem of open-source tools and products, with an emphasis on making development workflows simpler, more integrated, and easier to use. I enjoy collaborating on developer experience, automation, web engineering, design systems, and AI tooling.
+
+## Connect
+
+- **GitHub:** [@zskbot](https://github.com/zskbot)
+- **Website:** [velclaw.site](https://velclaw.site)
+- **Email:** [Nvht25052002@gmail.com](mailto:Nvht25052002@gmail.com)
+
+---
+
+
+---
+
+## Featured projects
+
+No third-party repository-card images are used here. Each project links to its real GitHub repository, and its badges read live repository metadata from GitHub through Shields.io.
+
+| Project | What it is | Live repository data |
+| --- | --- | --- |
+| [ClipViet Live](https://github.com/zskbot/clipviet.live) | Video and creator platform | ![Stars](https://img.shields.io/github/stars/zskbot/clipviet.live?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/clipviet.live?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/clipviet.live?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/clipviet.live?style=flat-square) |
+| [OCodeJS CLI](https://github.com/zskbot/ocodejs-cli) | Developer CLI and tooling | ![Stars](https://img.shields.io/github/stars/zskbot/ocodejs-cli?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/ocodejs-cli?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/ocodejs-cli?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/ocodejs-cli?style=flat-square) |
+| [Visual JSON](https://github.com/zskbot/visual-json) | JSON visualization tools | ![Stars](https://img.shields.io/github/stars/zskbot/visual-json?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/visual-json?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/visual-json?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/visual-json?style=flat-square) |
+| [GitHub Tools](https://github.com/zskbot/github-tools) | GitHub workflow utilities | ![Stars](https://img.shields.io/github/stars/zskbot/github-tools?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/github-tools?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/github-tools?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/github-tools?style=flat-square) |
+| [zskbot KIO AI](https://github.com/zskbot/zskbot-kio-ai) | AI assistant and tooling | ![Stars](https://img.shields.io/github/stars/zskbot/zskbot-kio-ai?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/zskbot-kio-ai?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/zskbot-kio-ai?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/zskbot-kio-ai?style=flat-square) |
+| [Auren.ai](https://github.com/zskbot/Auren.ai) | AI product workspace | ![Stars](https://img.shields.io/github/stars/zskbot/Auren.ai?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/Auren.ai?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/Auren.ai?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/Auren.ai?style=flat-square) |
+| [Dashboard CLI](https://github.com/zskbot/dashboard-cli) | Terminal dashboard tooling | ![Stars](https://img.shields.io/github/stars/zskbot/dashboard-cli?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/dashboard-cli?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/dashboard-cli?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/dashboard-cli?style=flat-square) |
+
+[Browse every public repository on GitHub →](https://github.com/zskbot?tab=repositories)
+
+
+
+---
 
 ---
 
@@ -45,26 +87,6 @@ These account-level numbers come from GitHub's public user API. Repository stars
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zskbot&hide_border=true&theme=transparent" alt="GitHub contribution streak for zskbot">
 </p>
-
-
-
-## Featured projects
-
-No third-party repository-card images are used here. Each project links to its real GitHub repository, and its badges read live repository metadata from GitHub through Shields.io.
-
-| Project | What it is | Live repository data |
-| --- | --- | --- |
-| [ClipViet Live](https://github.com/zskbot/clipviet.live) | Video and creator platform | ![Stars](https://img.shields.io/github/stars/zskbot/clipviet.live?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/clipviet.live?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/clipviet.live?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/clipviet.live?style=flat-square) |
-| [OCodeJS CLI](https://github.com/zskbot/ocodejs-cli) | Developer CLI and tooling | ![Stars](https://img.shields.io/github/stars/zskbot/ocodejs-cli?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/ocodejs-cli?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/ocodejs-cli?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/ocodejs-cli?style=flat-square) |
-| [Visual JSON](https://github.com/zskbot/visual-json) | JSON visualization tools | ![Stars](https://img.shields.io/github/stars/zskbot/visual-json?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/visual-json?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/visual-json?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/visual-json?style=flat-square) |
-| [GitHub Tools](https://github.com/zskbot/github-tools) | GitHub workflow utilities | ![Stars](https://img.shields.io/github/stars/zskbot/github-tools?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/github-tools?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/github-tools?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/github-tools?style=flat-square) |
-| [zskbot KIO AI](https://github.com/zskbot/zskbot-kio-ai) | AI assistant and tooling | ![Stars](https://img.shields.io/github/stars/zskbot/zskbot-kio-ai?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/zskbot-kio-ai?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/zskbot-kio-ai?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/zskbot-kio-ai?style=flat-square) |
-| [Auren.ai](https://github.com/zskbot/Auren.ai) | AI product workspace | ![Stars](https://img.shields.io/github/stars/zskbot/Auren.ai?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/Auren.ai?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/Auren.ai?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/Auren.ai?style=flat-square) |
-| [Dashboard CLI](https://github.com/zskbot/dashboard-cli) | Terminal dashboard tooling | ![Stars](https://img.shields.io/github/stars/zskbot/dashboard-cli?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/dashboard-cli?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/dashboard-cli?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/dashboard-cli?style=flat-square) |
-
-[Browse every public repository on GitHub →](https://github.com/zskbot?tab=repositories)
-
-
 
 ---
 
@@ -141,6 +163,8 @@ A categorized collection of technology and workflow badges. These badges identif
   <img src="https://img.shields.io/badge/DEV-0A0A0A?style=flat-square&logo=devdotto&logoColor=fff" alt="DEV Community">
   <img src="https://img.shields.io/badge/Hashnode-2962FF?style=flat-square&logo=hashnode&logoColor=fff" alt="Hashnode">
 </p>
+
+---
 
 ---
 
