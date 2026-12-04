@@ -30,55 +30,41 @@ The cards below are generated from GitHub profile and repository data. They upda
 
 <p align="center">
   <a href="https://github.com/zskbot?tab=repositories">
-    <img src="https://img.shields.io/github/repos/zskbot?label=Public%20repositories&style=for-the-badge&logo=github" alt="Live public repository count for zskbot">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fzskbot&query=%24.public_repos&label=Public%20repositories&style=for-the-badge&logo=github" alt="Live public repository count from the GitHub user API">
   </a>
   <a href="https://github.com/zskbot">
-    <img src="https://img.shields.io/github/followers/zskbot?label=Followers&style=for-the-badge&logo=github" alt="Live GitHub follower count for zskbot">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fzskbot&query=%24.followers&label=Followers&style=for-the-badge&logo=github" alt="Live follower count from the GitHub user API">
   </a>
-  <a href="https://github.com/zskbot/zskbot/commits/main">
-    <img src="https://img.shields.io/github/commit-activity/y/zskbot/zskbot?label=Profile%20repo%20commits%20%2F%20year&style=for-the-badge" alt="Live yearly commit activity for the profile repository">
+  <a href="https://github.com/zskbot?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-all%20public%20projects-181717?style=for-the-badge&logo=github" alt="Explore all public GitHub projects">
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/zskbot?tab=repositories">Browse all public repositories and their language breakdown on GitHub →</a>
-</p>
+These account-level numbers come from GitHub's public user API. Repository stars, forks, issues, languages, and update dates are shown separately for each project below. GitHub does not expose one native profile endpoint that totals stars across every repository.
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zskbot&hide_border=true&theme=transparent" alt="GitHub contribution streak for zskbot">
 </p>
 
-<p align="center">
-  <a href="https://github.com/zskbot?tab=repositories">
-    <img src="https://img.shields.io/github/followers/zskbot?label=Followers&style=for-the-badge&logo=github" alt="Current GitHub followers">
-  </a>
-  <a href="https://github.com/zskbot/zskbot">
-    <img src="https://img.shields.io/github/stars/zskbot/zskbot?style=for-the-badge&label=Profile%20repo%20stars" alt="Current stars on the zskbot profile repository">
-  </a>
-  <a href="https://github.com/zskbot/zskbot">
-    <img src="https://img.shields.io/github/forks/zskbot/zskbot?style=for-the-badge&label=Profile%20repo%20forks" alt="Current forks on the zskbot profile repository">
-  </a>
-  <a href="https://github.com/zskbot/zskbot">
-    <img src="https://img.shields.io/github/last-commit/zskbot/zskbot?style=for-the-badge" alt="Last commit date for the profile repository">
-  </a>
-  <a href="https://github.com/zskbot/zskbot">
-    <img src="https://img.shields.io/github/issues/zskbot/zskbot?style=for-the-badge" alt="Current open issues on the profile repository">
-  </a>
-  <a href="https://github.com/zskbot/zskbot">
-    <img src="https://img.shields.io/github/license/zskbot/zskbot?style=for-the-badge" alt="Current repository license">
-  </a>
-  <a href="https://github.com/zskbot/zskbot">
-    <img src="https://img.shields.io/github/languages/top/zskbot/zskbot?style=for-the-badge" alt="Primary language detected in the profile repository">
-  </a>
-</p>
 
-## Featured repository
 
-<p align="center">
-  <a href="https://github.com/zskbot/zskbot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=zskbot&repo=zskbot&hide_border=true&theme=transparent" alt="Live repository card for zskbot/zskbot">
-  </a>
-</p>
+## Featured projects
+
+No third-party repository-card images are used here. Each project links to its real GitHub repository, and its badges read live repository metadata from GitHub through Shields.io.
+
+| Project | What it is | Live repository data |
+| --- | --- | --- |
+| [ClipViet Live](https://github.com/zskbot/clipviet.live) | Video and creator platform | ![Stars](https://img.shields.io/github/stars/zskbot/clipviet.live?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/clipviet.live?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/clipviet.live?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/clipviet.live?style=flat-square) |
+| [OCodeJS CLI](https://github.com/zskbot/ocodejs-cli) | Developer CLI and tooling | ![Stars](https://img.shields.io/github/stars/zskbot/ocodejs-cli?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/ocodejs-cli?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/ocodejs-cli?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/ocodejs-cli?style=flat-square) |
+| [Visual JSON](https://github.com/zskbot/visual-json) | JSON visualization tools | ![Stars](https://img.shields.io/github/stars/zskbot/visual-json?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/visual-json?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/visual-json?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/visual-json?style=flat-square) |
+| [GitHub Tools](https://github.com/zskbot/github-tools) | GitHub workflow utilities | ![Stars](https://img.shields.io/github/stars/zskbot/github-tools?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/github-tools?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/github-tools?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/github-tools?style=flat-square) |
+| [zskbot KIO AI](https://github.com/zskbot/zskbot-kio-ai) | AI assistant and tooling | ![Stars](https://img.shields.io/github/stars/zskbot/zskbot-kio-ai?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/zskbot-kio-ai?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/zskbot-kio-ai?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/zskbot-kio-ai?style=flat-square) |
+| [Auren.ai](https://github.com/zskbot/Auren.ai) | AI product workspace | ![Stars](https://img.shields.io/github/stars/zskbot/Auren.ai?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/Auren.ai?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/Auren.ai?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/Auren.ai?style=flat-square) |
+| [Dashboard CLI](https://github.com/zskbot/dashboard-cli) | Terminal dashboard tooling | ![Stars](https://img.shields.io/github/stars/zskbot/dashboard-cli?style=flat-square) ![Forks](https://img.shields.io/github/forks/zskbot/dashboard-cli?style=flat-square) ![Issues](https://img.shields.io/github/issues/zskbot/dashboard-cli?style=flat-square) ![Language](https://img.shields.io/github/languages/top/zskbot/dashboard-cli?style=flat-square) |
+
+[Browse every public repository on GitHub →](https://github.com/zskbot?tab=repositories)
+
+
 
 ---
 
