@@ -19,7 +19,7 @@ I build developer tools, automation workflows, web applications, and AI-assisted
 
 - ✉️ **Email:** [Nvht25052002@gmail.com](mailto:Nvht25052002@gmail.com)
 - 💻 **GitHub:** [@zskbot](https://github.com/zskbot)
-- 🌐 **Website:** [velclaw.site](https://velclaw.site)
+- 🌐 **Website:** [huynhthuong.xyz](https://huynhthuong.xyz)
 - 🤝 **Collaboration:** developer tooling, automation, web applications, design systems, and AI agents.
 
 ---
