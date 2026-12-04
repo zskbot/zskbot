@@ -29,12 +29,19 @@ I build developer tools, automation workflows, web applications, and AI-assisted
 The cards below are generated from GitHub profile and repository data. They update independently as GitHub activity and repository metadata change; they are not manually entered totals.
 
 <p align="center">
-  <a href="https://github.com/zskbot">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=zskbot&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=transparent" alt="Live GitHub profile statistics for zskbot">
-  </a>
   <a href="https://github.com/zskbot?tab=repositories">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zskbot&layout=compact&langs_count=10&hide_border=true&theme=transparent" alt="Languages detected across public GitHub repositories">
+    <img src="https://img.shields.io/github/repos/zskbot?label=Public%20repositories&style=for-the-badge&logo=github" alt="Live public repository count for zskbot">
   </a>
+  <a href="https://github.com/zskbot">
+    <img src="https://img.shields.io/github/followers/zskbot?label=Followers&style=for-the-badge&logo=github" alt="Live GitHub follower count for zskbot">
+  </a>
+  <a href="https://github.com/zskbot/zskbot/commits/main">
+    <img src="https://img.shields.io/github/commit-activity/y/zskbot/zskbot?label=Profile%20repo%20commits%20%2F%20year&style=for-the-badge" alt="Live yearly commit activity for the profile repository">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/zskbot?tab=repositories">Browse all public repositories and their language breakdown on GitHub →</a>
 </p>
 
 <p align="center">
